@@ -1,0 +1,89 @@
+# Sui Build Artifacts
+build/
+.movement/
+
+# Move Build Files
+*.mv
+*.mvt
+
+# Sui Local Node Data
+.sui/
+
+# Package Lock Files
+Move.lock
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Node modules (if using TypeScript SDK)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+dist/
+out/
+
+# Test Coverage
+coverage/
+*.lcov
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# OS Files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Rust (if building from source)
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Python (if using Python tooling)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+ENV/
+
+# Sui Client Config (optional - some keep this)
+# client.yaml
+# sui.keystore
+
+# Documentation build
+docs/_build/
+
+# Local testing artifacts
+.test_cache/
+test_results/
+
+# Package manager
+.pnpm-store/
+.yarn/
+
+# Backup files
+*.bak
+*.backup
